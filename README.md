@@ -1,8 +1,3 @@
-#step by step guide to install mysql workbench with mysql server on base arch linux
-
-
-# راهنمای قدم به قدم نصب Mysql workbench همراه با  mysql server روی لینوکس های آرچ بیس
-
 # Step-by-Step Guide to Install MySQL Server and MySQL Workbench on Arch Linux-based Distributions
 
 This guide provides a comprehensive, step-by-step process for installing Oracle's MySQL Server and MySQL Workbench on Arch Linux and derivatives like Manjaro. Note that Arch Linux officially recommends MariaDB as a drop-in replacement for MySQL due to its community-driven development and compatibility. However, if you specifically need Oracle's MySQL (e.g., for certain features or compatibility), you can install it from the Arch User Repository (AUR). 
